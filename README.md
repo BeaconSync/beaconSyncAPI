@@ -6,7 +6,7 @@ Em uma enchente, quem não consegue sair de casa sozinho é quem mais corre risc
 
 > **Vídeo pitch:** https://youtu.be/uDvaUFjJfP8
 > 
-> **Vídeo de apresentação:**
+> **Vídeo de apresentação:** https://youtu.be/3YziAztv6Sc
 > 
 > **API publicada:** https://beaconsync-api.onrender.com/swagger-ui/index.html#/
 
